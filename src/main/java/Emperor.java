@@ -18,6 +18,6 @@ public class Emperor extends Person{
 
     @Override
     public String toString() {
-        return super.toString() + " Empire: " + empire + "\n Was before BCE: " + BCE;
+        return super.toString() + " Empire: " + empire + " Was before BCE: " + BCE;
     }
 }

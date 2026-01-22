@@ -23,8 +23,7 @@ public class Person {
 
 
     public String toString() {
-        return "Person{" +
-                firstName + ' ' +
+        return firstName + ' ' +
                 lastName + " - " +
                 "#" + phoneNumber;
     }
