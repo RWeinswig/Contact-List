@@ -117,16 +117,17 @@ public class ContactList {
 
                 int comparison = 0;
 
-                if (sortBy == 0) {
-                    comparison = p1.getFirstName().compareTo(p2.getFirstName());
+                switch(sortBy) {
+                    case 0:
+                        comparison = p1.getFirstName().compareTo(p2.getFirstName());
+                        break;
+                    case 1:
+                        comparison = p1.getLastName().compareTo(p2.getLastName());
+                        break;
+                    case 2:
+                        comparison = p1.getPhoneNumber().compareTo(p2.getPhoneNumber());
+                        break;
                 }
-                else if (sortBy == 1) {
-                    comparison = p1.getLastName().compareTo(p2.getLastName());
-                }
-                else if (sortBy == 2) {
-                    comparison = p1.getPhoneNumber().compareTo(p2.getPhoneNumber());
-                }
-
                 if (comparison > 0) {
                     contacts.set(j,p2);
                     contacts.set(j+1,p1);
