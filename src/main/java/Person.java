@@ -3,12 +3,14 @@ public class Person {
     private String lastName;
     private String phoneNumber;
 
+    // Initializes person
     public Person(String firstName, String lastName, String phoneNumber) {
         this.firstName = firstName;
         this.lastName = lastName;
         this.phoneNumber = phoneNumber;
     }
 
+    // Getters
     public String getFirstName() {
         return firstName;
     }
@@ -22,6 +24,7 @@ public class Person {
     }
 
 
+    // ToString
     public String toString() {
         return firstName + ' ' +
                 lastName + " - " +
